@@ -1,0 +1,92 @@
+name: update
+
+on:
+  schedule:
+    - cron: "17 * * * *" # hourly: agent releases
+    - cron: "43 6 * * 1" # Mondays: nixpkgs in flake.lock
+  workflow_dispatch:
+    inputs:
+      flake-lock:
+        description: Also update flake.lock
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: cachix/install-nix-action@v31
+        with:
+          github_access_token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Update flake.lock
+        if: github.event.schedule == '43 6 * * 1' || inputs.flake-lock
+        run: nix flake update
+
+      - name: Update agent sources
+        id: sources
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set +e
+          python3 -I scripts/update.py > bumps.txt
+          status=$?
+          set -e
+          cat bumps.txt
+          {
+            echo 'bumps<<EOF'
+            cat bumps.txt
+            echo EOF
+          } >> "$GITHUB_OUTPUT"
+          rm bumps.txt
+          # A failed agent is logged and skipped; the others still update.
+          if [ "$status" -ne 0 ]; then echo "::warning::some agents failed to update, see log"; fi
+
+      - name: Check for changes
+        id: diff
+        run: |
+          if git diff --quiet; then echo "changed=false" >> "$GITHUB_OUTPUT"; else echo "changed=true" >> "$GITHUB_OUTPUT"; fi
+
+      - name: Build and smoke test (x86_64-linux)
+        if: steps.diff.outputs.changed == 'true'
+        run: |
+          nix build .#claude-code .#codex .#opencode .#pi .#t3code
+          export HOME="$RUNNER_TEMP/home" CODEX_HOME="$RUNNER_TEMP/codex"
+          mkdir -p "$HOME" "$CODEX_HOME"
+          for bin in claude codex opencode pi t3; do
+            path=$(nix build ".#$(case $bin in claude) echo claude-code;; t3) echo t3code;; *) echo $bin;; esac)" --print-out-paths --no-link)/bin/$bin
+            echo "$bin: $(timeout 60 "$path" --version 2>&1 | tail -1)"
+          done
+
+      - name: Evaluate every system
+        if: steps.diff.outputs.changed == 'true'
+        run: |
+          for system in x86_64-linux aarch64-linux aarch64-darwin; do
+            for pkg in claude-code codex opencode pi t3code; do
+              nix eval --raw ".#packages.$system.$pkg.drvPath" > /dev/null
+            done
+          done
+
+      - name: Commit and push
+        if: steps.diff.outputs.changed == 'true'
+        env:
+          BUMPS: ${{ steps.sources.outputs.bumps }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ -n "$BUMPS" ]; then
+            subject=$(echo "$BUMPS" | sed 's/:.*-> /@/' | paste -sd ', ')
+            git commit -am "bump: $subject" -m "$BUMPS"
+          else
+            git commit -am "flake.lock: update"
+          fi
+          git push
