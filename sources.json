@@ -51,7 +51,7 @@
     }
   },
   "pi": {
-    "version": "1.10.0",
+    "version": "0.0.0",
     "systems": {
       "x86_64-linux": {
         "url": "https://github.com/earendil-works/pi/releases/download/v1.10.0/pi-linux-x64.tar.gz",
