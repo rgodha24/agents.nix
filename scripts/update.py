@@ -46,18 +46,22 @@ def version_key(version):
     return (core, (0,) + parts)
 
 
-def github_release(repo, tag_pattern, asset_names):
-    """Highest-versioned non-draft release (pre-releases included) whose tag
-    matches and whose assets for every system are all uploaded."""
+def github_release(repo, tag_pattern, asset_names, by_date=False, version_of=None):
+    """Newest non-draft release (pre-releases included) whose tag matches and
+    whose assets for every system are all uploaded. Newest means highest
+    version, or latest published with by_date (for date-tagged builds)."""
     releases = json.loads(http_get(f"https://api.github.com/repos/{repo}/releases?per_page=50"))
+    version_of = version_of or (lambda match: match.group(1))
     candidates = []
     for release in releases:
         match = re.fullmatch(tag_pattern, release["tag_name"])
         if not release["draft"] and match:
-            candidates.append((match, release))
-    candidates.sort(key=lambda c: version_key(c[0].group(1)), reverse=True)
-    for match, release in candidates:
-        version = match.group(1)
+            candidates.append((version_of(match), release))
+    if by_date:
+        candidates.sort(key=lambda c: c[1].get("published_at") or "", reverse=True)
+    else:
+        candidates.sort(key=lambda c: version_key(c[0]), reverse=True)
+    for version, release in candidates:
         uploaded = {
             a["name"]: a["browser_download_url"]
             for a in release["assets"]
@@ -119,10 +123,30 @@ def agy():
     return versions.pop(), {s: m["url"] for s, m in manifests.items()}
 
 
+def herdr():
+    """Preview builds are cut from main between tagged releases; take whichever
+    of a preview or a v* release was published last."""
+    plat = {"x86_64-linux": "linux-x86_64", "aarch64-linux": "linux-aarch64", "aarch64-darwin": "macos-aarch64"}
+
+    def version_of(match):
+        if match.group(1):
+            return match.group(1)
+        return f"0-unstable-{match.group(2)}-{match.group(3)[:8]}"
+
+    return github_release(
+        "herdrdev/herdr",
+        r"v(\d.*)|preview-(\d{4}-\d{2}-\d{2})-([0-9a-f]+)",
+        lambda v, s: f"herdr-{plat[s]}",
+        by_date=True,
+        version_of=version_of,
+    )
+
+
 AGENTS = {
     "agy": agy,
     "claude-code": claude_code,
     "codex": codex,
+    "herdr": herdr,
     "opencode": opencode,
     "pi": pi,
     "t3code": t3code,

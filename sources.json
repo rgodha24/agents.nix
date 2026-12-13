@@ -50,6 +50,23 @@
       }
     }
   },
+  "herdr": {
+    "version": "0-unstable-2026-12-05-47171967",
+    "systems": {
+      "x86_64-linux": {
+        "url": "https://github.com/herdrdev/herdr/releases/download/preview-2026-12-05-47171967debc/herdr-linux-x86_64",
+        "hash": "sha256-Ya7xklzSphObzRKoaiCMjJJ8VU7lWwKvHHdImBE6j2M="
+      },
+      "aarch64-linux": {
+        "url": "https://github.com/herdrdev/herdr/releases/download/preview-2026-12-05-47171967debc/herdr-linux-aarch64",
+        "hash": "sha256-nyY8/39bQpnObSjglxD7/EZT7amiCxnLJX4ljTfdnlY="
+      },
+      "aarch64-darwin": {
+        "url": "https://github.com/herdrdev/herdr/releases/download/preview-2026-12-05-47171967debc/herdr-macos-aarch64",
+        "hash": "sha256-HvNUNj1gzTTghSCnlP3oHl7T17Jv62UMQ+L5FNnLU/4="
+      }
+    }
+  },
   "opencode": {
     "version": "2.5.1",
     "systems": {

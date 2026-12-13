@@ -7,6 +7,7 @@ Nix packages for coding agents, each tracking the fastest release channel upstre
 | `agy` | `agy` | the CLI's own update manifest | `antigravity-public` GCS bucket |
 | `claude-code` | `claude` | `latest` (same as npm `next`) | `downloads.claude.ai` native binary |
 | `codex` | `codex` | alpha pre-releases | `openai/codex` `codex-package-*` release tarball |
+| `herdr` | `herdr` | preview builds from main, or a release if newer | `herdrdev/herdr` release binary (detects Nix and skips self-update) |
 | `opencode` | `opencode` | every GitHub release | `anomalyco/opencode` release binary |
 | `pi` | `pi` | every GitHub release | `badlogic/pi-mono` release binary |
 | `t3code` | `t3` | nightly | `pingdotgg/t3code` release tarball |
@@ -21,7 +22,7 @@ Self-updaters are turned off where the agent has a switch for it (`AGY_CLI_DISAB
 inputs.agents.url = "github:rgodha24/agents.nix";
 
 # then
-home.packages = with agents.packages.${system}; [agy claude-code codex opencode pi t3code];
+home.packages = with agents.packages.${system}; [agy claude-code codex herdr opencode pi t3code];
 # or nixpkgs.overlays = [agents.overlays.default];
 ```
 
