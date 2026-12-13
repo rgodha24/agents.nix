@@ -59,10 +59,10 @@ jobs:
       - name: Build and smoke test (x86_64-linux)
         if: steps.diff.outputs.changed == 'true'
         run: |
-          nix build .#claude-code .#codex .#opencode .#pi .#t3code
+          nix build .#agy .#claude-code .#codex .#opencode .#pi .#t3code
           export HOME="$RUNNER_TEMP/home" CODEX_HOME="$RUNNER_TEMP/codex"
           mkdir -p "$HOME" "$CODEX_HOME"
-          for bin in claude codex opencode pi t3; do
+          for bin in agy claude codex opencode pi t3; do
             path=$(nix build ".#$(case $bin in claude) echo claude-code;; t3) echo t3code;; *) echo $bin;; esac)" --print-out-paths --no-link)/bin/$bin
             echo "$bin: $(timeout 60 "$path" --version 2>&1 | tail -1)"
           done
@@ -71,7 +71,7 @@ jobs:
         if: steps.diff.outputs.changed == 'true'
         run: |
           for system in x86_64-linux aarch64-linux aarch64-darwin; do
-            for pkg in claude-code codex opencode pi t3code; do
+            for pkg in agy claude-code codex opencode pi t3code; do
               nix eval --raw ".#packages.$system.$pkg.drvPath" > /dev/null
             done
           done

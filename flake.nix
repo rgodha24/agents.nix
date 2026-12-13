@@ -1,5 +1,5 @@
 {
-  description = "Coding agents (claude-code, codex, opencode, pi, t3code) tracking each upstream's fastest release channel";
+  description = "Coding agents (agy, claude-code, codex, opencode, pi, t3code) tracking each upstream's fastest release channel";
 
   inputs.nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
 
@@ -22,7 +22,7 @@
         src = pkgs.fetchurl {inherit (asset) url hash;};
       };
     in
-      lib.genAttrs ["claude-code" "codex" "opencode" "pi" "t3code"] (
+      lib.genAttrs ["agy" "claude-code" "codex" "opencode" "pi" "t3code"] (
         name: pkgs.callPackage ./pkgs/${name}.nix (args name)
       );
   in {

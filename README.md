@@ -4,6 +4,7 @@ Nix packages for coding agents, each tracking the fastest release channel upstre
 
 | Package | Binary | Channel | Source |
 |---|---|---|---|
+| `agy` | `agy` | the CLI's own update manifest | `antigravity-public` GCS bucket |
 | `claude-code` | `claude` | `latest` (same as npm `next`) | `downloads.claude.ai` native binary |
 | `codex` | `codex` | alpha pre-releases | `openai/codex` `codex-package-*` release tarball |
 | `opencode` | `opencode` | every GitHub release | `anomalyco/opencode` release binary |
@@ -12,7 +13,7 @@ Nix packages for coding agents, each tracking the fastest release channel upstre
 
 Every package is upstream's prebuilt binary (patched for NixOS on Linux), so there is nothing to compile and no binary cache to set up. Systems: `x86_64-linux`, `aarch64-linux`, `aarch64-darwin`.
 
-Self-updaters are turned off where the agent has a switch for it (`DISABLE_AUTOUPDATER`, `OPENCODE_DISABLE_AUTOUPDATE`, `PI_SKIP_VERSION_CHECK`).
+Self-updaters are turned off where the agent has a switch for it (`AGY_CLI_DISABLE_AUTO_UPDATE`, `DISABLE_AUTOUPDATER`, `OPENCODE_DISABLE_AUTOUPDATE`, `PI_SKIP_VERSION_CHECK`).
 
 ## Use
 
@@ -20,7 +21,7 @@ Self-updaters are turned off where the agent has a switch for it (`DISABLE_AUTOU
 inputs.agents.url = "github:rgodha24/agents.nix";
 
 # then
-home.packages = with agents.packages.${system}; [claude-code codex opencode pi t3code];
+home.packages = with agents.packages.${system}; [agy claude-code codex opencode pi t3code];
 # or nixpkgs.overlays = [agents.overlays.default];
 ```
 

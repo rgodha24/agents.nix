@@ -108,7 +108,19 @@ def t3code():
     return github_release("pingdotgg/t3code", r"v(\d.*)", lambda v, s: f"t3-{v}-{plat[s]}.tar.gz")
 
 
+def agy():
+    """The manifests the CLI's own auto-updater reads, one per platform."""
+    base = "https://antigravity-cli-auto-updater-974169037036.us-central1.run.app/manifests"
+    plat = {"x86_64-linux": "linux_amd64", "aarch64-linux": "linux_arm64", "aarch64-darwin": "darwin_arm64"}
+    manifests = {s: json.loads(http_get(f"{base}/{plat[s]}.json")) for s in SYSTEMS}
+    versions = {m["version"] for m in manifests.values()}
+    if len(versions) != 1:  # platforms mid-rollout; wait for them to agree
+        raise RuntimeError(f"agy: platforms disagree on version: {sorted(versions)}")
+    return versions.pop(), {s: m["url"] for s, m in manifests.items()}
+
+
 AGENTS = {
+    "agy": agy,
     "claude-code": claude_code,
     "codex": codex,
     "opencode": opencode,
