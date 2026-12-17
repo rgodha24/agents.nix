@@ -1,18 +1,18 @@
 {
   "agy": {
-    "version": "1.5.32",
+    "version": "1.6.0",
     "systems": {
       "x86_64-linux": {
-        "url": "https://storage.googleapis.com/antigravity-public/antigravity-cli/1.5.32-6473668667244544/linux-x64/cli_linux_x64.tar.gz",
-        "hash": "sha256-4n6+UEng3THV1zQKwCN14VysyJLoeQUDQ60kRv+zWls="
+        "url": "https://storage.googleapis.com/antigravity-public/antigravity-cli/1.6.0-6289397793030144/linux-x64/cli_linux_x64.tar.gz",
+        "hash": "sha256-+of5ctKExpzC2tLtPwgMej7yKTq0l5isbzOKzX24tMY="
       },
       "aarch64-linux": {
-        "url": "https://storage.googleapis.com/antigravity-public/antigravity-cli/1.5.32-6473668667244544/linux-arm/cli_linux_arm64.tar.gz",
-        "hash": "sha256-gWRdN3O1jkehcrcUEQzIasmP81M9YL1habc2I0gX+jI="
+        "url": "https://storage.googleapis.com/antigravity-public/antigravity-cli/1.6.0-6289397793030144/linux-arm/cli_linux_arm64.tar.gz",
+        "hash": "sha256-tjjKR+TWrM9IFFUGHNgQja6ouJrJL3ZZSqBt7Wo7Sug="
       },
       "aarch64-darwin": {
-        "url": "https://storage.googleapis.com/antigravity-public/antigravity-cli/1.5.32-6473668667244544/darwin-arm/cli_mac_arm64.tar.gz",
-        "hash": "sha256-Y11joO9AiQqfXtIHkniSXj3laK5UPndzCerSOzNpnII="
+        "url": "https://storage.googleapis.com/antigravity-public/antigravity-cli/1.6.0-6289397793030144/darwin-arm/cli_mac_arm64.tar.gz",
+        "hash": "sha256-WDBnOoCnA1SsQThhBTbJmZSXPeei91RaCa2XUQG96rA="
       }
     }
   },
@@ -68,19 +68,19 @@
     }
   },
   "opencode": {
-    "version": "2.6.0",
+    "version": "2.6.1",
     "systems": {
       "x86_64-linux": {
-        "url": "https://github.com/anomalyco/opencode/releases/download/v2.6.0/opencode-linux-x64.tar.gz",
-        "hash": "sha256-FA/JVWGjL1J80lCLXkkp3wgMIY1Jhl6Lh+EWduDVRUE="
+        "url": "https://github.com/anomalyco/opencode/releases/download/v2.6.1/opencode-linux-x64.tar.gz",
+        "hash": "sha256-kIAsV65sGqsyJ0QxSBLJykya7l6plNP3nVXUgDbl6gI="
       },
       "aarch64-linux": {
-        "url": "https://github.com/anomalyco/opencode/releases/download/v2.6.0/opencode-linux-arm64.tar.gz",
-        "hash": "sha256-CgQpq5Syqa05jx6/v1X8dkoNasiFyy6hE4M8uCPtCz0="
+        "url": "https://github.com/anomalyco/opencode/releases/download/v2.6.1/opencode-linux-arm64.tar.gz",
+        "hash": "sha256-y9MyRrbkdm/J8PxurlYX++nckmqshB1ubBCQrU+JJbE="
       },
       "aarch64-darwin": {
-        "url": "https://github.com/anomalyco/opencode/releases/download/v2.6.0/opencode-darwin-arm64.zip",
-        "hash": "sha256-53Z2sCbKwG+KmGa6nbxg+q9hRjIBE8/7Fz6Wai9MLqU="
+        "url": "https://github.com/anomalyco/opencode/releases/download/v2.6.1/opencode-darwin-arm64.zip",
+        "hash": "sha256-nnpwiLEFhEQgMVI9aIGhBfm4zykP8tqzux8o7hh2x7k="
       }
     }
   },
@@ -102,19 +102,19 @@
     }
   },
   "t3code": {
-    "version": "0.1.17-nightly.20261217.6360",
+    "version": "0.1.17-nightly.20261217.6373",
     "systems": {
       "x86_64-linux": {
-        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.17-nightly.20261217.6360/t3-0.1.17-nightly.20261217.6360-linux-x64.tar.gz",
-        "hash": "sha256-kAxMb65nEpaQiTK4DGDtZzouGmC3F0PeDwQxBXqxOTc="
+        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.17-nightly.20261217.6373/t3-0.1.17-nightly.20261217.6373-linux-x64.tar.gz",
+        "hash": "sha256-y03f9ux1B0uMwxwwIWmremCfORKmWDnRry+5PHpH3rY="
       },
       "aarch64-linux": {
-        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.17-nightly.20261217.6360/t3-0.1.17-nightly.20261217.6360-linux-arm64.tar.gz",
-        "hash": "sha256-95oG1SCoTv466aBs32qVYwB72+eAUaELCsq5spJz0vA="
+        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.17-nightly.20261217.6373/t3-0.1.17-nightly.20261217.6373-linux-arm64.tar.gz",
+        "hash": "sha256-kyUYOStBG1pPaQTkWBFhf6pfkj0DoXi0WZVzf7nkSv8="
       },
       "aarch64-darwin": {
-        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.17-nightly.20261217.6360/t3-0.1.17-nightly.20261217.6360-darwin-arm64.tar.gz",
-        "hash": "sha256-PS3SlnLA4KVo6Uri1u+cW1ad7Ux80l5xzNeQuTvjqk8="
+        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.17-nightly.20261217.6373/t3-0.1.17-nightly.20261217.6373-darwin-arm64.tar.gz",
+        "hash": "sha256-uCznTo6I6wbv+cgOa82gxT2qeBKAhvBueMhVWwx9FJY="
       }
     }
   }
