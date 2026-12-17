@@ -17,19 +17,19 @@
     }
   },
   "claude-code": {
-    "version": "2.1.351",
+    "version": "2.1.352",
     "systems": {
       "x86_64-linux": {
-        "url": "https://downloads.claude.ai/claude-code-releases/2.1.351/linux-x64/claude",
-        "hash": "sha256-z9Znw8EeXYZ4vCIwppVTvTlBMy+xY7IB3KcYdYRECFA="
+        "url": "https://downloads.claude.ai/claude-code-releases/2.1.352/linux-x64/claude",
+        "hash": "sha256-i8lKhG02U1HFicPiSbPBXeD0+nsX4yuQOtE32c/fovo="
       },
       "aarch64-linux": {
-        "url": "https://downloads.claude.ai/claude-code-releases/2.1.351/linux-arm64/claude",
-        "hash": "sha256-Mokt0UFWRKXV3fn/P/CjYq6PM9k/Naa70Bq75SDjuNk="
+        "url": "https://downloads.claude.ai/claude-code-releases/2.1.352/linux-arm64/claude",
+        "hash": "sha256-yMtFwrDZnI/4yNXIK+4xZKNn2lAN50Y1r7ZWJ47fhYg="
       },
       "aarch64-darwin": {
-        "url": "https://downloads.claude.ai/claude-code-releases/2.1.351/darwin-arm64/claude",
-        "hash": "sha256-DxmoQe6yhwbUJkQhZV/fKkVtJW7C86FU7n8LzgFxY0w="
+        "url": "https://downloads.claude.ai/claude-code-releases/2.1.352/darwin-arm64/claude",
+        "hash": "sha256-NmvqGphFhEpUuSj5n7dGocGSTD6s6saEufYB56ZdUUg="
       }
     }
   },
@@ -68,19 +68,19 @@
     }
   },
   "opencode": {
-    "version": "2.6.1",
+    "version": "2.6.3",
     "systems": {
       "x86_64-linux": {
-        "url": "https://github.com/anomalyco/opencode/releases/download/v2.6.1/opencode-linux-x64.tar.gz",
-        "hash": "sha256-kIAsV65sGqsyJ0QxSBLJykya7l6plNP3nVXUgDbl6gI="
+        "url": "https://github.com/anomalyco/opencode/releases/download/v2.6.3/opencode-linux-x64.tar.gz",
+        "hash": "sha256-JpWf1m2WxdkkHTCHJamKv97OGTcXQZj1pABBiy9KfTA="
       },
       "aarch64-linux": {
-        "url": "https://github.com/anomalyco/opencode/releases/download/v2.6.1/opencode-linux-arm64.tar.gz",
-        "hash": "sha256-y9MyRrbkdm/J8PxurlYX++nckmqshB1ubBCQrU+JJbE="
+        "url": "https://github.com/anomalyco/opencode/releases/download/v2.6.3/opencode-linux-arm64.tar.gz",
+        "hash": "sha256-9UCRDHDufF4syGbCv3wod6H1O99A4rEQ7A/cjGQ5FbA="
       },
       "aarch64-darwin": {
-        "url": "https://github.com/anomalyco/opencode/releases/download/v2.6.1/opencode-darwin-arm64.zip",
-        "hash": "sha256-nnpwiLEFhEQgMVI9aIGhBfm4zykP8tqzux8o7hh2x7k="
+        "url": "https://github.com/anomalyco/opencode/releases/download/v2.6.3/opencode-darwin-arm64.zip",
+        "hash": "sha256-cccFERKtGf4tTtfENR/lx3GAp0y+aTcqtDqzxl3+304="
       }
     }
   },
@@ -102,19 +102,19 @@
     }
   },
   "t3code": {
-    "version": "0.1.17-nightly.20261217.6373",
+    "version": "0.1.17-nightly.20261217.6386",
     "systems": {
       "x86_64-linux": {
-        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.17-nightly.20261217.6373/t3-0.1.17-nightly.20261217.6373-linux-x64.tar.gz",
-        "hash": "sha256-y03f9ux1B0uMwxwwIWmremCfORKmWDnRry+5PHpH3rY="
+        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.17-nightly.20261217.6386/t3-0.1.17-nightly.20261217.6386-linux-x64.tar.gz",
+        "hash": "sha256-Pr+Czetj15KhMr/hhEFV6VJYLUkk8X0AOmBWAbo/KiI="
       },
       "aarch64-linux": {
-        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.17-nightly.20261217.6373/t3-0.1.17-nightly.20261217.6373-linux-arm64.tar.gz",
-        "hash": "sha256-kyUYOStBG1pPaQTkWBFhf6pfkj0DoXi0WZVzf7nkSv8="
+        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.17-nightly.20261217.6386/t3-0.1.17-nightly.20261217.6386-linux-arm64.tar.gz",
+        "hash": "sha256-OnwSLmUxkB0AUCs8Fa7mMtrlfrdGHB+kFDJZxIWXvy0="
       },
       "aarch64-darwin": {
-        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.17-nightly.20261217.6373/t3-0.1.17-nightly.20261217.6373-darwin-arm64.tar.gz",
-        "hash": "sha256-uCznTo6I6wbv+cgOa82gxT2qeBKAhvBueMhVWwx9FJY="
+        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.17-nightly.20261217.6386/t3-0.1.17-nightly.20261217.6386-darwin-arm64.tar.gz",
+        "hash": "sha256-PmUW6uLz62aRW6s+N3KOt8nObZf+vtpb4yN7+GXgT84="
       }
     }
   }
