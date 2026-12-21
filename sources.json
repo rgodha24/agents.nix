@@ -34,19 +34,19 @@
     }
   },
   "codex": {
-    "version": "0.180.0-alpha.13",
+    "version": "0.180.0-alpha.15",
     "systems": {
       "x86_64-linux": {
-        "url": "https://github.com/openai/codex/releases/download/rust-v0.180.0-alpha.13/codex-package-x86_64-unknown-linux-musl.tar.gz",
-        "hash": "sha256-BGCwyUL7nhWnkQAbRaI6QujEyM594wtW8YiN9OOP64M="
+        "url": "https://github.com/openai/codex/releases/download/rust-v0.180.0-alpha.15/codex-package-x86_64-unknown-linux-musl.tar.gz",
+        "hash": "sha256-lFyRhs83VC8YmUwBVA4OaTFoTKrVRTe0Wm6J9fQ129k="
       },
       "aarch64-linux": {
-        "url": "https://github.com/openai/codex/releases/download/rust-v0.180.0-alpha.13/codex-package-aarch64-unknown-linux-musl.tar.gz",
-        "hash": "sha256-4uLRE2hFJgIgIA8vWS93rqItpIm3QSsdXIS8gWxrw4c="
+        "url": "https://github.com/openai/codex/releases/download/rust-v0.180.0-alpha.15/codex-package-aarch64-unknown-linux-musl.tar.gz",
+        "hash": "sha256-LW73FrFymVN79CF58sOrZFSvf0rAG/YTvbVyglhswp8="
       },
       "aarch64-darwin": {
-        "url": "https://github.com/openai/codex/releases/download/rust-v0.180.0-alpha.13/codex-package-aarch64-apple-darwin.tar.gz",
-        "hash": "sha256-owNxO15vyD6zSnh+qIHBg3xaoIKfLsm03Lp0ZR5ynWM="
+        "url": "https://github.com/openai/codex/releases/download/rust-v0.180.0-alpha.15/codex-package-aarch64-apple-darwin.tar.gz",
+        "hash": "sha256-YBQ/SRlixPpHxVFfIB+BoaaEM+RkVvUmsYXVpwcVA4A="
       }
     }
   },
@@ -102,19 +102,19 @@
     }
   },
   "t3code": {
-    "version": "0.1.18-nightly.20261220.6546",
+    "version": "0.1.18-nightly.20261221.6559",
     "systems": {
       "x86_64-linux": {
-        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.18-nightly.20261220.6546/t3-0.1.18-nightly.20261220.6546-linux-x64.tar.gz",
-        "hash": "sha256-N4w+157uLTGQzcjovvk7L6BpiCsB3TzGAyRRo+KP4iY="
+        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.18-nightly.20261221.6559/t3-0.1.18-nightly.20261221.6559-linux-x64.tar.gz",
+        "hash": "sha256-IZx26Q5MEHcDse9/o4jjmp7hnvfSx3XPz7mfW1LU2ns="
       },
       "aarch64-linux": {
-        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.18-nightly.20261220.6546/t3-0.1.18-nightly.20261220.6546-linux-arm64.tar.gz",
-        "hash": "sha256-903Se+yzUY5KYeMQOwwGTUqnfKE8VAT8eyVFjFqK0a0="
+        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.18-nightly.20261221.6559/t3-0.1.18-nightly.20261221.6559-linux-arm64.tar.gz",
+        "hash": "sha256-YfqmrbJTH0VPn/6dfuRLYKxTiOscqxCBdXsY8o1jrmo="
       },
       "aarch64-darwin": {
-        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.18-nightly.20261220.6546/t3-0.1.18-nightly.20261220.6546-darwin-arm64.tar.gz",
-        "hash": "sha256-ylSq24xm10Hgp6pH9juMwvG3/g0pnsRvByzd2BGKyCs="
+        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.18-nightly.20261221.6559/t3-0.1.18-nightly.20261221.6559-darwin-arm64.tar.gz",
+        "hash": "sha256-l8IfpJ/jPMq+vb9N6ePu62CNp7ICgw9hzuB5z3QeIao="
       }
     }
   }
