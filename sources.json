@@ -102,19 +102,19 @@
     }
   },
   "t3code": {
-    "version": "0.1.18-nightly.20261225.6774",
+    "version": "0.1.18-nightly.20261225.6787",
     "systems": {
       "x86_64-linux": {
-        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.18-nightly.20261225.6774/t3-0.1.18-nightly.20261225.6774-linux-x64.tar.gz",
-        "hash": "sha256-i6F71X5H4V8pImwoGrr88UDzRQglIPqfLPK66iNwbF8="
+        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.18-nightly.20261225.6787/t3-0.1.18-nightly.20261225.6787-linux-x64.tar.gz",
+        "hash": "sha256-Web/IEg7hEyy+A8c8a0K11iMobiriM4BEs18JES9qto="
       },
       "aarch64-linux": {
-        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.18-nightly.20261225.6774/t3-0.1.18-nightly.20261225.6774-linux-arm64.tar.gz",
-        "hash": "sha256-oYGhtCOXl1VfWaXmVyL1meAibmZJxclE0fyxAauNFbk="
+        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.18-nightly.20261225.6787/t3-0.1.18-nightly.20261225.6787-linux-arm64.tar.gz",
+        "hash": "sha256-kxry6WaIh8E6W3JxjcO/21Bx7v7Z7SzfsX4zZVPt4mE="
       },
       "aarch64-darwin": {
-        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.18-nightly.20261225.6774/t3-0.1.18-nightly.20261225.6774-darwin-arm64.tar.gz",
-        "hash": "sha256-KihIShGIHhuMT8odoBxdckWWZsWMuu+6AfNzXVEYXqA="
+        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.18-nightly.20261225.6787/t3-0.1.18-nightly.20261225.6787-darwin-arm64.tar.gz",
+        "hash": "sha256-LLOpfar60JCXSEoe5UmpfIynUL+8t2znc1CqalW8RWs="
       }
     }
   }
